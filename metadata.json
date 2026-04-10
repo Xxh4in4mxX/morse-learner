@@ -1,0 +1,5 @@
+{
+  "name": "Wabun Morse Learner",
+  "description": "Ứng dụng học tín hiệu phát quang bảng chữ cái Hiragana (Wabun Morse code) với 2 chế độ Luyện tập và Kiểm tra.",
+  "requestFramePermissions": []
+}
